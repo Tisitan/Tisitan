@@ -10,6 +10,7 @@
 
 | Repo | Kind | Summary · 核心思路 |
 | :--- | :--- | :--- |
+| **[building-a-personal-agent](https://github.com/Tisitan/building-a-personal-agent)** | `guide` `py-stdlib` | Modular bilingual field guide to building an always-on Personal Agent: 8 chapters, 16 SVG diagrams & 4 zero-dep stdlib prototypes.<br>个人常驻代理中英双语工程手记：8 章实战思路、16 张原创架构图与 4 份零依赖标准库最小原型。 |
 | **[ui-focus-proto](https://github.com/Tisitan/ui-focus-proto)** | `proto` `py-stdlib` | UI Agent perception reference: `@eN/@vN` OCR-icon box fusion + semantic focus pipe + `cid` snapshot guard.<br>零依赖标准库 UI Agent 感知原型：控件/视觉框融合、语义聚焦管道与快照防误点。 |
 | **[dot-sandbox-egress-guide](https://github.com/Tisitan/dot-sandbox-egress-guide)** | `note` `guide` | Field-tested boundary map & relay patterns for letting sandboxed AI agents reach self-hosted services.<br>沙盒内 AI Agent 联通自托管服务的实测边界测绘与中继模式手记。 |
 | **[mc-over-wss-relay](https://github.com/Tisitan/mc-over-wss-relay)** | `minimal` `py-stdlib` | Single-file stdlib WSS tunnel relay + WS bridge connecting restricted clients/agents to a Minecraft server.<br>单文件标准库 WSS 隧道原型，让受限沙盒/客户端直连 Minecraft 服务端。 |
