@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 276" width="960" height="276" role="img" aria-label="Tisitan Terminal Profile">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f0fdf4"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="276" rx="12" fill="url(#bg)"/>
+  <path d="M 12 0 H 948 A 12 12 0 0 1 960 12 V 38 H 0 V 12 A 12 12 0 0 1 12 0 Z" fill="url(#bar)"/>
+  <line x1="0" y1="38" x2="960" y2="38" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="0.75" y="0.75" width="958.5" height="274.5" rx="11.5" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <circle cx="24" cy="19" r="5.5" fill="#ef4444" opacity="0.85"/>
+  <circle cx="43" cy="19" r="5.5" fill="#f59e0b" opacity="0.85"/>
+  <circle cx="62" cy="19" r="5.5" fill="#22c55e" opacity="0.85"/>
+  <text x="86" y="23" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#334155">tisitan@lab — zsh — 96×18</text>
+  <text x="936" y="23" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#64748b">[READ-ONLY ARCHIVE]</text>
+
+  <g font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', 'Noto Sans Mono CJK SC', 'Noto Sans CJK SC', monospace" font-size="14">
+    <text x="28" y="72"><tspan fill="#16a34a" font-weight="700">$</tspan><tspan fill="#0f172a"> cat profile.yml</tspan></text>
+
+    <text x="28" y="106" fill="#0284c7">handle:</text>
+    <text x="112" y="106" fill="#0f172a" font-weight="700">Tisitan</text>
+
+    <text x="28" y="134" fill="#0284c7">thesis:</text>
+    <text x="112" y="134" fill="#1e293b">"Code is cheap now. Clear mental models &amp; minimal proofs aren't."</text>
+
+    <text x="28" y="162" fill="#0284c7">note:</text>
+    <text x="112" y="162" fill="#334155">"AI 时代实现很便宜，这里只留思路拆解、边界测绘与最小可跑原型。"</text>
+
+    <text x="28" y="190" fill="#0284c7">focus:</text>
+    <text x="112" y="190" fill="#15803d">[ai-agents, ui-perception, sandbox-egress, self-hosting]</text>
+
+    <text x="28" y="218" fill="#0284c7">policy:</text>
+    <text x="112" y="218" fill="#b45309">"archived as-is · take the idea, build your own / 随缘存档，拿走思路"</text>
+
+    <text x="28" y="250"><tspan fill="#16a34a" font-weight="700">$</tspan><tspan fill="#475569"> ls -la ./ideas-and-prototypes/</tspan></text>
+    <rect x="306" y="237" width="9" height="16" fill="#16a34a" opacity="0.85"/>
+  </g>
+</svg>

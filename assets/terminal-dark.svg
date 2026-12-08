@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 276" width="960" height="276" role="img" aria-label="Tisitan Terminal Profile">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080c0a"/>
+      <stop offset="100%" stop-color="#0d1411"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14201a"/>
+      <stop offset="100%" stop-color="#0f1813"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="88%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="960" height="276" rx="12" fill="url(#bg)"/>
+  <rect width="960" height="276" rx="12" fill="url(#glow)"/>
+  <path d="M 12 0 H 948 A 12 12 0 0 1 960 12 V 38 H 0 V 12 A 12 12 0 0 1 12 0 Z" fill="url(#bar)"/>
+  <line x1="0" y1="38" x2="960" y2="38" stroke="#1f3a2b" stroke-width="1"/>
+  <rect x="0.75" y="0.75" width="958.5" height="274.5" rx="11.5" fill="none" stroke="#224432" stroke-width="1.5"/>
+
+  <!-- Window traffic lights -->
+  <circle cx="24" cy="19" r="5.5" fill="#ef4444" opacity="0.9"/>
+  <circle cx="43" cy="19" r="5.5" fill="#f59e0b" opacity="0.9"/>
+  <circle cx="62" cy="19" r="5.5" fill="#22c55e" opacity="0.9"/>
+  <text x="86" y="23" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#6ee7b7">tisitan@lab — zsh — 96×18</text>
+  <text x="936" y="23" text-anchor="end" font-family="'JetBrains Mono', Consolas, monospace" font-size="11.5" fill="#4b7561">[READ-ONLY ARCHIVE]</text>
+
+  <!-- Terminal output -->
+  <g font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'DejaVu Sans Mono', 'Noto Sans Mono CJK SC', 'Noto Sans CJK SC', monospace" font-size="14">
+    <text x="28" y="72"><tspan fill="#4ade80" font-weight="700">$</tspan><tspan fill="#e2e8f0"> cat profile.yml</tspan></text>
+
+    <text x="28" y="106" fill="#38bdf8">handle:</text>
+    <text x="112" y="106" fill="#f8fafc" font-weight="700">Tisitan</text>
+
+    <text x="28" y="134" fill="#38bdf8">thesis:</text>
+    <text x="112" y="134" fill="#e2e8f0">"Code is cheap now. Clear mental models &amp; minimal proofs aren't."</text>
+
+    <text x="28" y="162" fill="#38bdf8">note:</text>
+    <text x="112" y="162" fill="#cbd5e1">"AI 时代实现很便宜，这里只留思路拆解、边界测绘与最小可跑原型。"</text>
+
+    <text x="28" y="190" fill="#38bdf8">focus:</text>
+    <text x="112" y="190" fill="#a7f3d0">[ai-agents, ui-perception, sandbox-egress, self-hosting]</text>
+
+    <text x="28" y="218" fill="#38bdf8">policy:</text>
+    <text x="112" y="218" fill="#fbbf24">"archived as-is · take the idea, build your own / 随缘存档，拿走思路"</text>
+
+    <text x="28" y="250"><tspan fill="#4ade80" font-weight="700">$</tspan><tspan fill="#94a3b8"> ls -la ./ideas-and-prototypes/</tspan></text>
+    <rect x="306" y="237" width="9" height="16" fill="#4ade80" opacity="0.85"/>
+  </g>
+</svg>
